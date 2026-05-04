@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { Check, Trash2, Plus, Calendar, Info, LogOut, Search, Tag, Edit2, X, Clock } from 'lucide-react';
+import { Check, Trash2, Plus, Info, LogOut, Search, Tag, Edit2, X, Clock } from 'lucide-react';
 
 interface Task {
   id: string;
@@ -75,8 +75,9 @@ export default function Home() {
   };
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect, react-hooks/exhaustive-deps
+    // eslint-disable-next-line
     fetchUser().then(() => fetchTasks());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleLogout = async () => {

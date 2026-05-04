@@ -64,7 +64,7 @@ export async function getTasks() {
   const pool = await getMysqlPool();
   if (pool) {
     const [rows] = await pool.query('SELECT * FROM tasks');
-    return (rows as any[]).map(r => ({
+    return (rows as Array<{ completed: number, [key: string]: unknown }>).map(r => ({
       ...r,
       completed: r.completed === 1 // Convert TINYINT(1) back to boolean
     }));
@@ -82,7 +82,7 @@ export async function getUsers() {
 }
 
 // Universal Setters (Adapter Pattern)
-export async function saveTasks(tasks: any[]) {
+export async function saveTasks(tasks: Array<{ id: string; userId: string; title: string; description?: string; completed: boolean; priority?: string; category?: string; dueDate?: string; createdAt: number }>) {
   const pool = await getMysqlPool();
   if (pool) {
     const connection = await pool.getConnection();
@@ -112,7 +112,7 @@ export async function saveTasks(tasks: any[]) {
   return writeDb(dbPathTasks, tasks);
 }
 
-export async function saveUsers(users: any[]) {
+export async function saveUsers(users: Array<{ id: string; username: string; email?: string; name?: string; password?: string; role?: string }>) {
   const pool = await getMysqlPool();
   if (pool) {
     const connection = await pool.getConnection();
