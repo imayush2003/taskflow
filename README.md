@@ -20,6 +20,10 @@ TaskFlow is a modern, full-stack, multi-tenant task management platform built wi
 
 ## 🚀 Getting Started
 
+## 👑 Admin Access
+To access the Secure Admin Dashboard, you must register a new account with the exact username **`admin`**. The system will automatically detect this and bootstrap your account with administrative privileges.
+
+
 ### Prerequisites
 - Node.js 18+
 - A MySQL database (Local or Cloud-hosted like Aiven/TiDB)
@@ -49,11 +53,4 @@ TaskFlow is a modern, full-stack, multi-tenant task management platform built wi
    ```
    The application will automatically build the required SQL tables on launch. Visit `http://localhost:3000` to see your app!
 
-## 👑 Admin Access
-To access the Secure Admin Dashboard, you must register a new account with the exact username **`admin`**. The system will automatically detect this and bootstrap your account with administrative privileges.
 
-## 🌐 Deployment
-TaskFlow is fully optimized for Vercel. 
-1. Import your repository to Vercel.
-2. Add your cloud database connection string to Vercel's Environment Variables under the key `MYSQL_URI`.
-3. Click Deploy!
