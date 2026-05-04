@@ -1,0 +1,33 @@
+[
+  {
+    "id": "66cb8dc2-c321-4e64-bd2b-4df5706c7820",
+    "username": "Ayush",
+    "password": "123456"
+  },
+  {
+    "id": "7485cd8e-6ae4-455d-a42d-ba86e2c17e03",
+    "username": "Ayush1",
+    "password": "12345"
+  },
+  {
+    "id": "ab6fb830-4dca-4a5f-9fa2-f7fe66591a9c",
+    "username": "Ayush12",
+    "password": "12345"
+  },
+  {
+    "id": "fd3a05d0-c0e1-4385-a7db-5fe85973f7bb",
+    "username": "Ashray007",
+    "email": "ashray123@gmail.com",
+    "name": "Ashray",
+    "password": "000000",
+    "role": "user"
+  },
+  {
+    "id": "d03deb53-d8c1-4285-9664-fc7da4a88495",
+    "username": "admin",
+    "email": "admin123@gmail.com",
+    "name": "Admin",
+    "password": "987654",
+    "role": "admin"
+  }
+]
